@@ -3,7 +3,7 @@
 // properties. PlastikCAD's `src/sync/drive.ts`, lifted. With the drive.file
 // scope the app sees only files it created, which is all it needs, and
 // nothing else in the Drive.
-import { APP_NAME, FILE_EXTENSION, FILE_FORMAT, isWorldName } from '../app';
+import { APP_NAME, FILE_EXTENSION, FILE_FORMAT, isWorldName } from '../appInfo';
 import type { Remote, RemoteFile } from './engine';
 
 const API = 'https://www.googleapis.com/drive/v3';

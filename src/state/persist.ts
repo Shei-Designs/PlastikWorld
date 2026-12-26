@@ -1,5 +1,5 @@
 // Preferences, kept in localStorage. Worlds themselves live in files, not here.
-import { FILE_FORMAT } from '../app';
+import { FILE_FORMAT } from '../appInfo';
 import { newId } from '../model/math';
 
 export type Theme = 'dark' | 'light';

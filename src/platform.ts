@@ -7,7 +7,7 @@
 // sheet, and a folder cannot be picked at all (a robot package comes in as the
 // zip PlastikCAD exports).
 import { addPluginListener, invoke, isTauri } from '@tauri-apps/api/core';
-import { APP_NAME } from './app';
+import { APP_NAME } from './appInfo';
 import type { PackageFiles } from './robot/package';
 
 export interface FileFilter {

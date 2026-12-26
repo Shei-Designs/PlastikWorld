@@ -7,7 +7,7 @@
 // Version 1 files kept assets by path and heights as 0..1 of a top height;
 // they still open, with their assets marked absent until read back (the
 // store does that on desktop) and their heights turned into meters.
-import { FILE_FORMAT, FILE_VERSION } from '../app';
+import { FILE_FORMAT, FILE_VERSION } from '../appInfo';
 import { floatsFromBase64, floatsToBase64, fromBase64, toBase64 } from '../io/base64';
 import { decodeText, encodeText } from '../io/format';
 import { resample } from '../io/heightmap';

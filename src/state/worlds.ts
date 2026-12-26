@@ -6,7 +6,7 @@
 // path on disk, a record key in the browser. The id inside the file identifies
 // the world across copies and devices (that is what sync will use); the key
 // says where it is now.
-import { FILE_EXTENSION, FILE_FORMAT } from '../app';
+import { FILE_EXTENSION, FILE_FORMAT } from '../appInfo';
 import { HEAD_BYTES, headerOf, readHeader } from '../model/file';
 import type { WorldHeader } from '../model/file';
 import { newId } from '../model/math';

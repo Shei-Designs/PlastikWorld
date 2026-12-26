@@ -3,7 +3,7 @@
 // menus all drive the same functions.
 import { useSyncExternalStore } from 'react';
 import { unzipSync, zipSync } from 'fflate';
-import { APP_NAME, FILE_EXTENSION, isWorldName } from '../app';
+import { APP_NAME, FILE_EXTENSION, isWorldName } from '../appInfo';
 import { gazeboBundle } from '../io/gazebo';
 import { blenderBundle } from '../io/glb';
 import { mujocoBundle } from '../io/mjcf';

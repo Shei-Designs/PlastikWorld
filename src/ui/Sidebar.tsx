@@ -1,6 +1,6 @@
 // The left panel: the brand row, the file bar with its menu, the world's
 // contents as a tree, and the assets it draws from.
-import { APP_NAME } from '../app';
+import { APP_NAME } from '../appInfo';
 import type { Asset, LightKind, World } from '../model/types';
 import {
   addLight,
