@@ -494,8 +494,10 @@ describe('sample worlds', () => {
       if (robots.length === 3 && world.objects.some((o) => world.assets.find((a) => a.id === o.asset)?.kind === 'robot')) {
         expect(gazebo.copies).toHaveLength(1);
         expect(mujoco.copies).toHaveLength(1);
-        // Only the ROS package carries a USD stage.
-        expect(isaac.copies).toHaveLength(1);
+        // A robot goes to Isaac only when its package carries a USD stage. PlastikCAD's packages did until its
+        // Isaac export became a scene of its own; without one the writer says so and leaves the robot out.
+        const staged = world.objects.filter((o) => robots.some((r) => r.id === o.asset && r.kind === 'robot' && r.usd));
+        expect(isaac.copies).toHaveLength(staged.length);
       }
       expect(gazebo.notes.filter((n) => /could not be read/.test(n))).toEqual([]);
       if (!OUT) continue;

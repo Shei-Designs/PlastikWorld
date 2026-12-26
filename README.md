@@ -10,16 +10,16 @@ MuJoCo or Isaac Sim in each engine's own format.
 PlastikCAD makes the things (a staircase, a table, a robot); PlastikWorld
 places them and describes the scene. The split is deliberate: PlastikCAD
 stays a modeller with a flat floor, and this app is the environment editor
-beside it, for people doing rapid prototyping on open source tools (ROS 2,
-Gazebo, MuJoCo, Isaac Sim, Blender) who want one pipeline instead of five.
+beside it, for rapid prototyping with ROS 2, Gazebo, MuJoCo, Isaac Sim and
+Blender.
 
-Runs locally on Linux, Windows and macOS; nothing leaves your machine. Free
-software under the GPL-3.0.
+Runs locally on Linux, Windows and macOS, with no account. Google Drive sync
+is optional. Free software under the GPL-3.0.
 
 PlastikWorld is a [Shei Designs](https://sheidesigns.com) project,
 designed and built by [Andrew O'Shei](https://andrewoshei.com).
 
-> **Status: bootstrapped, not yet released.** The model, the three engine
+> **Status: alpha.** The model, the three engine
 > writers, the package readers and the viewer are in place and tested. The
 > Gazebo and MuJoCo exports run in their engines (`pnpm smoke:gazebo`,
 > `pnpm smoke:mujoco`: the terrain, the props and the robots land where the

@@ -39,7 +39,7 @@ jobs:
             id=$(gh api "repos/$GITHUB_REPOSITORY/releases" \
               -f tag_name="$TAG" \
               -f target_commitish="$GITHUB_SHA" \
-              -f name="PlastikWorld $TAG" \
+              -f name="PlastikWorld $TAG (alpha)" \
               -F body=@.github/release-notes.md \
               -F draft=true \
               -F generate_release_notes=true \
@@ -93,6 +93,9 @@ jobs:
       - uses: tauri-apps/tauri-action@v0
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # The Google OAuth client for Drive sync (README > Google Drive sync); without these the app says sync is not set up.
+          VITE_GOOGLE_CLIENT_ID: ${{ secrets.VITE_GOOGLE_CLIENT_ID }}
+          VITE_GOOGLE_CLIENT_SECRET: ${{ secrets.VITE_GOOGLE_CLIENT_SECRET }}
         with:
           releaseId: ${{ needs.create-release.outputs.release_id }}
           args: ${{ matrix.args }}
